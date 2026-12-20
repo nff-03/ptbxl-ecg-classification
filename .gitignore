@@ -1,0 +1,18 @@
+# PTB-XL dataset files
+ptbxl_database.csv
+scp_statements.csv
+records100/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# OS files
+.DS_Store
